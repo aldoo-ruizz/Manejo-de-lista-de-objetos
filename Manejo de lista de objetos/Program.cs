@@ -6,6 +6,10 @@ using System.Threading.Tasks;
 
 namespace Manejo_de_lista_de_objetos.clases
 {
+    /// <summary>
+    /// ARD 12032026 
+    /// se creo una clase Estudiante con atributos Nombre, Edad, Carrera y Promedio.
+    /// </summary>
     internal class Program
     {
         static void Main(string[] args)
